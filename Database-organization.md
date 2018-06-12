@@ -42,7 +42,17 @@ volume/workspaces/user
 
 example : volume/workspaces/raphael
 
+## Global library
 
+When every volume has the same structure, it is easy to run a script that builds a global library
+that links to every dataset. This provide a single entry point to all the datasets and save us the
+burden of browsing through N volumes to find data. An example would be : 
 
+/home/library/simulations/MITgcm/llc1080/experiment_XXX (link to volume X)
+                                 llc90/eccov4r3 (link to volume Y)
+                          POP/...
+              observations/...
+              workspaces/raphael (link to volume Z)
+                         rpa     (link to volume A)
 
 
